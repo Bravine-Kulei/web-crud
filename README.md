@@ -286,18 +286,6 @@ interaction are behaving as expected.
 
 ---
 
-### 8. How to Extend This Project
-
-Some natural next steps if you wanted to grow this demo:
-
-- Add **authentication** (e.g., token or JWT) and make tasks user-specific.
-- Implement **filtering & searching** (e.g., by completion status or date range).
-- Add **pagination** for large task lists.
-- Introduce **tests** (e.g., using `pytest` or Django's test framework) that:
-  - Create tasks via the API.
-  - Assert behavior of each CRUD endpoint.
-- Add **OpenAPI/Swagger** documentation using `drf-spectacular` or `drf-yasg`.
-
 This project is intentionally small, so any of the above can be layered on
 without major refactors.
 
